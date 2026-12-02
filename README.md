@@ -3,6 +3,7 @@
 <div align="center">
 
 [![PyPI version](https://img.shields.io/pypi/v/loggerbuf.svg)](https://pypi.org/project/loggerbuf/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/loggerbuf?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/loggerbuf)
 [![Python Versions](https://img.shields.io/pypi/pyversions/loggerbuf.svg)](https://pypi.org/project/loggerbuf/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://github.com/calavraian/LoggerBuf/actions/workflows/ci.yml/badge.svg)](https://github.com/calavraian/LoggerBuf/actions)
